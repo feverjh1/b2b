@@ -873,10 +873,30 @@ footer a:hover { color: #fff; text-decoration: underline; }
   body { font-size: 16px; }
   section { padding: 62px 0; }
   .container { padding: 0 20px; }
-  .topbar .container { min-height: 62px; padding-top: 8px; padding-bottom: 8px; }
-  .brand { font-size: 13.5px; }
-  .nav { gap: 2px; width: 100%; justify-content: flex-start; }
-  .nav a { font-size: 14px; padding: 7px 10px; }
+  /* 상단 메뉴: 브랜드 줄과 메뉴 줄을 분리해 메뉴가 모바일 전체 폭을 쓰도록 */
+  .topbar .container {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 6px;
+    min-height: 0;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+  .brand { font-size: 13.5px; align-self: flex-start; }
+  .nav {
+    flex-wrap: nowrap;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 13.5px;
+    letter-spacing: -.01em;
+    padding: 7px 9px;
+  }
   .hero .container { padding-top: 66px; padding-bottom: 66px; }
   .cards, .steps, .stats { grid-template-columns: 1fr; }
   .compare { display: block; overflow-x: auto; white-space: nowrap; }
@@ -884,4 +904,10 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .cta-band .container { display: block; }
   .cta-band .btn { margin-top: 22px; }
   .pagehead .container { padding-top: 52px; padding-bottom: 46px; }
+}
+
+/* 360px 안팎의 작은 화면에서도 메뉴 4개가 한 줄에 들어가도록 한 번 더 조임 */
+@media (max-width: 400px) {
+  .brand { font-size: 13px; }
+  .nav a { font-size: 12.8px; padding: 6px 6px; }
 }
