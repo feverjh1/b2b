@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="B2B SALES PARTNER">
+  <title>B2B SALES PARTNER</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#17305A"/>
+      <stop offset="1" stop-color="#0C1D38"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 딥 네이비 둥근 사각형 바탕 -->
+  <rect x="0" y="0" width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- 골드 상승 스텝 (순서 · 성장) -->
+  <rect x="14" y="35" width="9" height="12" rx="2.4" fill="#E8B73A" fill-opacity="0.62"/>
+  <rect x="27.5" y="27" width="9" height="20" rx="2.4" fill="#E8B73A" fill-opacity="0.84"/>
+  <rect x="41" y="18" width="9" height="29" rx="2.4" fill="#E8B73A"/>
+
+  <!-- 골드 악센트 라인 (기준선) -->
+  <rect x="14" y="51" width="36" height="2.2" rx="1.1" fill="#E8B73A" fill-opacity="0.5"/>
+</svg>
