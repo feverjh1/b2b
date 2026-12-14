@@ -905,9 +905,3 @@ footer a:hover { color: #fff; text-decoration: underline; }
   .cta-band .btn { margin-top: 22px; }
   .pagehead .container { padding-top: 52px; padding-bottom: 46px; }
 }
-
-/* 360px 안팎의 작은 화면에서도 메뉴 4개가 한 줄에 들어가도록 한 번 더 조임 */
-@media (max-width: 400px) {
-  .brand { font-size: 13px; }
-  .nav a { font-size: 12.8px; padding: 6px 6px; }
-}
