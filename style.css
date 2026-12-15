@@ -181,6 +181,13 @@ a { color: var(--navy-2); }
   font-size: clamp(17px, 2vw, 22px);
   font-weight: 600;
   color: #d8e4f6;
+  word-break: keep-all;
+}
+
+.hero .lead .lab {
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: -0.01em;
 }
 
 .hero .slogan {
